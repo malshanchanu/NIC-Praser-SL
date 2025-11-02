@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lanka NIC Parser</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        
+        
+        <h1>Sri Lanka NIC Parser</h1>
+        <p class="subtitle">Extract encoded information from Sri Lankan national identity card numbers</p>
+        
+        <div class="format-info">
+            <strong>Format:</strong> Old format (9 digits + V/X) or new format (12 digits). Encodes birth year, day of year, and gender.
+            <br><br>
+            <strong>Examples:</strong>
+            <br>• Old: 992578123V 
+            <br>• New: 199925812345
+        </div>
+        
+        <div class="input-group">
+            <label for="idNumber">Enter NIC Number:</label>
+            <input type="text" id="idNumber" placeholder="e.g., 199525812345 or 992578123V">
+        </div>
+        
+        <button onclick="parseID()">Parse NIC Number</button>
+        
+        <div class="error" id="error"></div>
+        
+        <div class="result" id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
